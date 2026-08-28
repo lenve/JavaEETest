@@ -1,4 +1,4 @@
-package org.sang;
+package org.sang.test;
 
 import java.util.Random;
 

@@ -1,8 +1,11 @@
-package org.sang;
+package org.sang.entity;
+
+import org.hibernate.validator.constraints.NotBlank;
 
 import javax.persistence.Entity;
 import javax.persistence.GeneratedValue;
 import javax.persistence.Id;
+import javax.validation.constraints.Max;
 
 /**
  * Created by sang on 2017/1/4.
@@ -11,8 +14,10 @@ import javax.persistence.Id;
 public class Person {
     @Id
     @GeneratedValue
+    @NotBlank
     private Long id;
     private String name;
+    @Max(18)
     private Integer age;
     private String address;
 

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/Test4/pom.xml" />
+        <option value="$PROJECT_DIR$/Test5/pom.xml" />
+        <option value="$PROJECT_DIR$/MyBlog/pom.xml" />
+        <option value="$PROJECT_DIR$/Test8-EL/pom.xml" />
+        <option value="$PROJECT_DIR$/Test6-AOP/pom.xml" />
+        <option value="$PROJECT_DIR$/Test22-JPA/pom.xml" />
+        <option value="$PROJECT_DIR$/Test17-Test/pom.xml" />
+        <option value="$PROJECT_DIR$/Test23-REST/pom.xml" />
+        <option value="$PROJECT_DIR$/Test7-Scope/pom.xml" />
+        <option value="$PROJECT_DIR$/Test11-Event/pom.xml" />
+        <option value="$PROJECT_DIR$/Test12-Aware/pom.xml" />
+        <option value="$PROJECT_DIR$/Test25-Cache/pom.xml" />
+        <option value="$PROJECT_DIR$/Test10-Profile/pom.xml" />
+        <option value="$PROJECT_DIR$/Test21-WebChat/pom.xml" />
+        <option value="$PROJECT_DIR$/Test28-Spring1/pom.xml" />
+        <option value="$PROJECT_DIR$/Test26-Security/pom.xml" />
+        <option value="$PROJECT_DIR$/Test27-mybatis3/pom.xml" />
+        <option value="$PROJECT_DIR$/Test27-mybatis4/pom.xml" />
+        <option value="$PROJECT_DIR$/Test27-mybatis5/pom.xml" />
+        <option value="$PROJECT_DIR$/Test27-mybatis6/pom.xml" />
+        <option value="$PROJECT_DIR$/Test27-mybatis7/pom.xml" />
+        <option value="$PROJECT_DIR$/Test27-mybatis8/pom.xml" />
+        <option value="$PROJECT_DIR$/Test27-mybatis9/pom.xml" />
+        <option value="$PROJECT_DIR$/Test14-Scheduled/pom.xml" />
+        <option value="$PROJECT_DIR$/Test16-GroupAnno/pom.xml" />
+        <option value="$PROJECT_DIR$/Test19-MyStarter/pom.xml" />
+        <option value="$PROJECT_DIR$/Test20-WebSocket/pom.xml" />
+        <option value="$PROJECT_DIR$/Test18-FileUpload/pom.xml" />
+        <option value="$PROJECT_DIR$/Test18-SpringMVC1/pom.xml" />
+        <option value="$PROJECT_DIR$/Test18-SpringMVC2/pom.xml" />
+        <option value="$PROJECT_DIR$/Test18-SpringMVC3/pom.xml" />
+        <option value="$PROJECT_DIR$/Test20-Thymeleaf1/pom.xml" />
+        <option value="$PROJECT_DIR$/Test15-Conditional/pom.xml" />
+        <option value="$PROJECT_DIR$/Test19-SpringBoot2/pom.xml" />
+        <option value="$PROJECT_DIR$/Test24-Transaction/pom.xml" />
+        <option value="$PROJECT_DIR$/Test13-TaskExecutor/pom.xml" />
+        <option value="$PROJECT_DIR$/Test9-BeanLiftCycle/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="21" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>
