@@ -1,4 +1,4 @@
-package org.sang;
+package org.sang.test;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

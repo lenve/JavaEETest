@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="test20-thymeleaf1" />
+        <module name="test23-rest" />
+        <module name="Test11-Event" />
+        <module name="test25-cache" />
+        <module name="Test28-Spring1" />
+        <module name="test22-jpa" />
+        <module name="Test6" />
+        <module name="Test5" />
+        <module name="Test4" />
+        <module name="Test13-TaskExecutor" />
+        <module name="Test18-FileUpload" />
+        <module name="Test27-mybatis9" />
+        <module name="Test27-mybatis7" />
+        <module name="org.sang.mystarter" />
+        <module name="Test27-mybatis8" />
+        <module name="Test27-mybatis5" />
+        <module name="Test27-mybatis6" />
+        <module name="Test27-mybatis3" />
+        <module name="Test27-mybatis4" />
+        <module name="test26-security" />
+        <module name="Test17-Test" />
+        <module name="Test15-Conditional" />
+        <module name="MyBlog" />
+        <module name="Test7-Scope" />
+        <module name="Test10-Profile" />
+        <module name="test21-webchat" />
+        <module name="test19-springboot2" />
+        <module name="Test18-SpringMVC3" />
+        <module name="Test16-GroupAnno" />
+        <module name="Test18-SpringMVC1" />
+        <module name="Test9-BeanLiftCycle" />
+        <module name="Test12-Aware" />
+        <module name="Test18-SpringMVC2" />
+        <module name="Test8-EL" />
+        <module name="Test14-Scheduled" />
+        <module name="test20-websocket" />
+        <module name="test24-transaction" />
+      </profile>
+    </annotationProcessing>
+  </component>
+</project>

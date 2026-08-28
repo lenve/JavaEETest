@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/Test19-MyStarter/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Test19-MyStarter/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Test19-SpringBoot2/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Test20-Thymeleaf1/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Test20-WebSocket/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Test21-WebChat/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Test22-JPA/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Test23-REST/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Test24-Transaction/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Test25-Cache/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Test26-Security/src/main/java" charset="UTF-8" />
+  </component>
+</project>
